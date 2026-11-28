@@ -1,0 +1,5 @@
+export { Casper, CasperAvatar } from './Casper'
+export { CasperProvider } from './CasperProvider'
+export { useCasper } from './context'
+export { allFaces, builtInFaces, customFaces, casperLibrary, casperStateGroups, gestures, spinnerStates } from './faces'
+export type { CasperApi, CasperView, SayOptions } from './useCasperBrain'

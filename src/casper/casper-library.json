@@ -1,0 +1,57 @@
+{
+  "clips": [],
+  "states": [],
+  "faces": [
+    {
+      "name": "wink",
+      "blinks": false,
+      "smile": 0.6,
+      "eyes": {
+        "left": [{ "d": "M50 26.5V73.5", "fill": false, "stroke": { "width": 43, "cap": "round" } }],
+        "right": [
+          { "d": "M27 58Q50 36 73 58", "fill": false, "stroke": { "width": 12, "cap": "round" } }
+        ]
+      }
+    },
+    {
+      "name": "star",
+      "blinks": true,
+      "smile": 0.5,
+      "eyes": {
+        "left": [
+          {
+            "d": "M50 22L57.7 41.6L79.4 42.3L62.6 55.6L68.2 76.6L50 64.7L31.8 76.6L37.4 55.6L20.6 42.3L42.3 41.6Z",
+            "stroke": { "width": 7, "join": "round" }
+          }
+        ]
+      }
+    },
+    {
+      "name": "heart",
+      "blinks": true,
+      "smile": 0.7,
+      "eyes": {
+        "left": [
+          {
+            "d": "M50 76C28 62 20 50 25 39C29 30 40 27 50 37C60 27 71 30 75 39C80 50 72 62 50 76Z",
+            "stroke": { "width": 6, "join": "round" }
+          }
+        ]
+      }
+    },
+    {
+      "name": "dizzy",
+      "blinks": false,
+      "smile": -0.3,
+      "eyes": {
+        "left": [
+          {
+            "d": "M30 32L70 68M70 32L30 68",
+            "fill": false,
+            "stroke": { "width": 13, "cap": "round" }
+          }
+        ]
+      }
+    }
+  ]
+}
